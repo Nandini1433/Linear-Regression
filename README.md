@@ -138,4 +138,4 @@ Through this project, I gained practical experience in data preprocessing, regre
 
 **Nandini Pandigunta**
 
-GitHub: https://github.com/pandiguntanandinireddy12
+GitHub: https://github.com/nandini1433
